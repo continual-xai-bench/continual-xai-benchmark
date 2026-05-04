@@ -1,0 +1,119 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "continual-xai-benchmark"
+version = "1.0.0"
+description = "Attribution-stability benchmark for continual learning on temporal provenance graphs (NeurIPS 2026 Evaluations & Datasets Track)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Anonymous Author", email = "anonymous@neurips2026.org" }]
+keywords = [
+    "continual-learning",
+    "explainability",
+    "attribution",
+    "temporal-graph-networks",
+    "intrusion-detection",
+    "benchmark",
+    "evaluation-protocol",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Security",
+    "Operating System :: OS Independent",
+    "Development Status :: 4 - Beta",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.11",
+    "pandas>=2.0",
+    "huggingface_hub>=0.23",
+    "pyyaml>=6.0",
+    "rich>=13.0",
+]
+
+[project.optional-dependencies]
+torch = [
+    "torch>=2.1",
+    "torch-geometric>=2.5",
+]
+test = [
+    "pytest>=7.4",
+    "pytest-cov>=4.1",
+]
+dev = [
+    "continual-xai-benchmark[test]",
+    "ruff>=0.5",
+    "mypy>=1.10",
+    "mlcroissant>=1.0",
+]
+
+[project.urls]
+Homepage = "https://anonymous.4open.science/r/continual-xai-benchmark"
+Paper = "https://openreview.net/forum?id=TBD"
+
+[project.scripts]
+continual-xai-repro = "benchmark.repro:main"
+continual-xai-stats = "benchmark.stats:main"
+continual-xai-download = "benchmark.download_anchors:main"
+
+[tool.setuptools]
+packages = ["benchmark", "methods", "data"]
+
+[tool.setuptools.package-data]
+benchmark = ["py.typed"]
+methods = ["py.typed"]
+data = ["py.typed"]
+
+# ---------------------------------------------------------------------------
+# Lint / format
+# ---------------------------------------------------------------------------
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "PL", "RUF"]
+ignore = [
+    "PLR0913",  # Too many arguments -- scientific functions often have many knobs
+    "PLR2004",  # Magic values -- acceptable in tests + statistical constants
+    "E501",     # Line too long -- handled by formatter
+    "RUF001",   # Ambiguous unicode in identifiers -- n/a here
+    "RUF002",   # Ambiguous unicode in docstrings -- en-dashes, ≈, ≥ are standard in scientific writing
+    "RUF003",   # Ambiguous unicode in comments
+    "PLC0415",  # Non-top-level import -- intentional for optional dependencies (pandas, warnings)
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["PLR2004", "S101"]
+
+# ---------------------------------------------------------------------------
+# Types
+# ---------------------------------------------------------------------------
+[tool.mypy]
+python_version = "3.10"
+strict = false
+warn_unused_ignores = true
+warn_redundant_casts = true
+disallow_untyped_defs = false
+ignore_missing_imports = true
+
+# ---------------------------------------------------------------------------
+# Tests
+# ---------------------------------------------------------------------------
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+filterwarnings = [
+    "error",
+    "ignore::DeprecationWarning",
+    "ignore::PendingDeprecationWarning",
+]

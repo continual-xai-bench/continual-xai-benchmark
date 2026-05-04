@@ -1,0 +1,26 @@
+[
+  {
+    "dataset": "trace",
+    "n_anchors": 412,
+    "n_attack": 162,
+    "n_benign": 250,
+    "held_out_window": 4,
+    "out_path": "/tmp/anchor_dump/anchors-trace.json"
+  },
+  {
+    "dataset": "theia",
+    "n_anchors": 424,
+    "n_attack": 174,
+    "n_benign": 250,
+    "held_out_window": 2,
+    "out_path": "/tmp/anchor_dump/anchors-theia.json"
+  },
+  {
+    "dataset": "cicids",
+    "n_anchors": 500,
+    "n_attack": 250,
+    "n_benign": 250,
+    "held_out_window": 4,
+    "out_path": "/tmp/anchor_dump/anchors-cicids.json"
+  }
+]

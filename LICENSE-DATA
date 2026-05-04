@@ -1,0 +1,65 @@
+Continual-XAI Benchmark — Anchor Sets, Croissant Metadata, and Result Tables
+Copyright (c) 2026 Anonymous (NeurIPS 2026 E&D Track — double-blind submission)
+
+This work is licensed under the Creative Commons Attribution 4.0 International
+License (CC-BY-4.0).
+
+You are free to:
+
+  - Share    — copy and redistribute the material in any medium or format
+  - Adapt    — remix, transform, and build upon the material for any purpose,
+               even commercially.
+
+Under the following terms:
+
+  - Attribution — You must give appropriate credit, provide a link to the
+    license, and indicate if changes were made. You may do so in any
+    reasonable manner, but not in any way that suggests the licensor endorses
+    you or your use.
+  - No additional restrictions — You may not apply legal terms or
+    technological measures that legally restrict others from doing anything
+    the license permits.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+--------------------------------------------------------------------------------
+
+SCOPE. This license applies to:
+
+  - data/anchors/anchors-trace.json
+  - data/anchors/anchors-theia.json
+  - data/anchors/anchors-cicids.json
+  - croissant_anchors.json
+  - tables/*.tex, tables/*.csv
+  - data/cicids-subset/*  (100 MB CI smoke-test subset, derived from CICIDS2017
+    under its research license; re-distribution under CC-BY-4.0 is permitted
+    by the CICIDS2017 license terms)
+
+NOT COVERED by this license (obtain separately from upstream):
+
+  - DARPA TC Engagement 3 raw provenance data
+    -> https://github.com/darpa-i2o/Transparent-Computing (research license)
+  - CICIDS2017 full dataset
+    -> https://www.unb.ca/cic/datasets/ids-2017.html (research license)
+
+SUGGESTED ATTRIBUTION:
+
+  "Continual-XAI Benchmark anchor sets (CC-BY-4.0), NeurIPS 2026 E&D Track"
+
+or as a citation:
+
+  @inproceedings{anon2026continualxai,
+    title     = {Continual-XAI Benchmark: Attribution-Stability Evaluation
+                 Protocol for Temporal Graph Anomaly Detection under Concept
+                 Drift},
+    author    = {Anonymous},
+    booktitle = {NeurIPS 2026 Evaluations \& Datasets Track (under review)},
+    year      = {2026}
+  }
+
+--------------------------------------------------------------------------------
+
+NOTE (double-blind submission, April 2026): the copyright holder line is
+intentionally anonymized for NeurIPS 2026 E&D Track review. On acceptance,
+this file will be updated to reflect the actual author(s) and institution(s);
+the CC-BY-4.0 grant itself is unchanged by that update.

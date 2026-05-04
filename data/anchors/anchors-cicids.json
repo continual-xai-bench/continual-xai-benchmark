@@ -1,0 +1,3502 @@
+[
+  {
+    "edge_id": 3018851,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3065122,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3008294,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3039715,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2971260,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3027955,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3075629,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3051597,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2973328,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2970413,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2977931,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3043820,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3018376,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2987727,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3081552,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3061756,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3073862,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3071940,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2967363,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3003236,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3035631,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2978115,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3018152,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3086323,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3042305,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2967582,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3039275,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3000384,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3009739,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2969076,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2984685,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2978999,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2991783,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3002655,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3026948,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3029949,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3035112,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3072752,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3033525,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3082656,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3064663,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3034834,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3081190,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2970277,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3026545,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2985941,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3057811,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2977212,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3025887,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3036981,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2982954,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2967616,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3010276,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2977165,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3074403,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3055352,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3003862,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2992131,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3001121,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3075348,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3037293,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3056786,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2973557,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2982159,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3010147,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2990999,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2990072,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3051804,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2992302,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3076463,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3054729,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2975128,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3057563,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3043493,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2995860,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3001396,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3054832,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3029593,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3083971,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3024362,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3003183,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3056585,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3030085,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3047735,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2994895,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3036564,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3055498,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2994877,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3002095,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3071971,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2967836,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3083046,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2992090,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3054586,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3077430,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3020942,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3061466,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3056763,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3053243,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3056409,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3039683,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3034069,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3056942,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3060531,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2985823,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3017966,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3025126,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3053797,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3020551,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3081002,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3026294,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3044606,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2967191,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3066693,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3030155,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3021298,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3025618,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2989919,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3047409,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2966018,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2984630,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3027428,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3056258,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2990197,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3002212,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2975333,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3052181,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2966673,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2992667,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2982162,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3019646,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3016927,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2973689,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2975445,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2992085,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2966367,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3037159,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3081701,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3038190,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3030716,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3047990,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3044177,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3060462,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3003462,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3056882,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2967293,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3055133,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2973699,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3015763,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3061976,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2974538,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2968645,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3081909,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2985815,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3056749,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2976071,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3020126,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2965956,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3029530,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2974930,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2993523,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2971344,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2975039,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3085672,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2995555,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3046293,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2995949,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3004308,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2983510,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3007746,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3007368,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3051917,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3063586,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3035926,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3008593,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3090339,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3044766,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3066134,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3052538,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3055263,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2974580,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3066031,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3089886,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3054905,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2970207,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2984484,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3018493,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3054771,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2983694,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3054664,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3003610,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3010368,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2971417,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2977978,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3053760,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3028886,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3018257,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3077652,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3090724,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3044920,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3034263,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3029230,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3061720,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2976326,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2982874,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3034829,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3062578,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3025416,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3026954,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3091056,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3081061,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3061903,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3008691,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3062817,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3055354,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3019263,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2993644,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2999522,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3055691,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3017882,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2975526,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3082301,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3000547,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2969506,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3081671,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3081043,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3090947,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3003904,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2985769,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3047539,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3056321,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2977118,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3065493,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2983567,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3021080,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2967959,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3037612,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3089846,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2970998,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2995184,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3025330,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3043509,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3035378,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3055537,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3055979,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2991687,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3056060,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2977332,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3045727,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2991911,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3014095,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2996995,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3094603,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3116510,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3004345,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3051396,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3089500,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3112676,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3050678,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3079733,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3051429,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3015031,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3005058,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3095903,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3095873,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2996090,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3013506,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2989019,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3069064,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3048350,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3042011,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3059348,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3112313,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3116915,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3089006,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3031331,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3102056,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3058310,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3116281,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3102397,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3023038,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3094230,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3040688,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3107382,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_LOW",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3092953,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2997772,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3089744,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2988529,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3089244,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2971619,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3030994,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3113640,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3112372,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3058804,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3105376,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3105585,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3079337,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3031183,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3097685,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3112006,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3006021,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3032872,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3118203,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3059650,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2998083,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3092494,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3119256,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3024043,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3032838,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2998350,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3091871,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3088984,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3112401,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3006546,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_SSH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3105812,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3113059,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3032522,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2971737,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3023088,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3094577,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3108393,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3102485,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3087411,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3108294,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3014445,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3115156,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3070199,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3067199,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3110461,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3048533,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3106623,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3104120,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3041134,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3111776,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3014127,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3097627,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3109005,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3102423,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3108507,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3094802,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3058645,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2988259,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3050522,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3097523,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_SSH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3101846,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3066940,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3039898,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3078058,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3095267,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3049040,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3109611,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3023254,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3088117,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3079969,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3092604,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3095443,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3005174,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3014840,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3106459,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3104265,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3024213,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3058355,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3032118,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3014123,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3050119,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3094132,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3091344,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3078752,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3069599,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3041046,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3087347,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3069890,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3114364,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2996122,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3013856,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3104654,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3112477,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2971741,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3100588,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3080611,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3071350,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3097325,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2979804,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3021732,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3079066,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2980925,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2988807,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3098279,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2972167,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3100206,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2980474,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3096257,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3118278,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3088123,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3103315,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_LOW",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3099321,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3013710,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3114773,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3116480,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3093453,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3099285,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3098821,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3058106,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3114682,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3114248,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3114293,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3005458,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3094931,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3014456,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3069232,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2971591,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3079790,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3117072,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_LOW",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3104988,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3099438,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3004931,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3022081,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3078389,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3070375,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2972925,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3105145,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3117069,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3118245,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3107852,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2981700,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3013009,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3041895,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3059076,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3113362,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3101597,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3105427,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3112489,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3117124,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3014148,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3014515,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3040477,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3087879,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3023362,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3067922,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3069326,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3118789,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2998025,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2996847,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3087368,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3106276,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3114039,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3087478,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2996314,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3104268,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3060062,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3098594,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3023718,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3005333,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3097371,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3107960,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3069190,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3106421,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3101268,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3103040,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_LOW",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3040726,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3059947,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3050194,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3032875,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3060313,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3004875,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3039915,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3040987,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3103399,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3098725,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3096343,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3039954,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3106479,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3050171,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3110385,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3095884,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3078870,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3013555,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3118952,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3115749,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "OTHER",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3060166,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3013626,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3091204,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3112245,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3032408,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 2996385,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3004969,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3051434,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3107025,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3100220,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3109605,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3102915,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3106046,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_LOW",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3092635,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3013497,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HIGH",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3118603,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3118790,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3112138,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3048375,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTP",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3107873,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "TCP_HTTPS",
+    "dataset": "cicids"
+  },
+  {
+    "edge_id": 3068155,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "UDP_DNS",
+    "dataset": "cicids"
+  }
+]

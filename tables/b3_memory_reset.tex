@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{TGN-memory-reset ablation (B3), 4 seeds per cell. Memory state is zeroed at every window boundary instead of persisting. Stability (higher is better) and Forgetting ($1{-}$retention[$W_4$]; lower is better) shown per (method, dataset). On THEIA the main-text ranking DER++A $>$ DER++ $>$ EWC $>$ Naive is preserved. On TRACE the ordering becomes DER++A $>$ EWC $\geq$ Naive $>$ DER++: \emph{vanilla DER++ drops below Naive}, while the attribution-preserving variant DER++A is still on top. This indicates that when the neighbor-aggregation memory is removed, the logit-replay term alone can \emph{harm} stability, and the attribution term is what preserves it. Forgetting is negative across the board because zeroing memory frees the model to adapt each window to its own distribution; the effect is larger on TRACE, where the original memory is $\sim 5\times$ bigger and therefore carried more information.}
+\label{tab:b3_memreset}
+\small
+\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{THEIA} & \multicolumn{2}{c}{TRACE} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Method & Stab~$\uparrow$ & Forget~$\downarrow$ & Stab~$\uparrow$ & Forget~$\downarrow$ \\
+\midrule
+Naive & 0.824\textsubscript{$\pm$0.014} & -0.277\textsubscript{$\pm$0.018} & 0.921\textsubscript{$\pm$0.047} & -0.181\textsubscript{$\pm$0.129} \\
+EWC & 0.863\textsubscript{$\pm$0.039} & -0.267\textsubscript{$\pm$0.025} & 0.932\textsubscript{$\pm$0.049} & -0.205\textsubscript{$\pm$0.123} \\
+DER++ & 0.980\textsubscript{$\pm$0.008} & -0.144\textsubscript{$\pm$0.081} & 0.901\textsubscript{$\pm$0.009} & -0.434\textsubscript{$\pm$0.066} \\
+DER++A & 0.987\textsubscript{$\pm$0.007} & -0.023\textsubscript{$\pm$0.036} & 0.939\textsubscript{$\pm$0.017} & -0.395\textsubscript{$\pm$0.033} \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,26 @@
+\begin{table}[h]
+\centering
+\caption{Compact summary of primary pairwise tests vs.\ DER++A on $W_2$ saliency stability ($n{=}16$ paired seeds; paired Wilcoxon two-sided; Bonferroni threshold $\alpha/9{=}5.6{\times}10^{-3}$). Bold: Bonferroni-significant. Sign of $\Delta$ is DER++A minus comparator. Full bootstrap CIs in App.~\ref{app:stats}.}
+\label{tab:pairwise_summary}
+\small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{3}{c}{TRACE} & \multicolumn{3}{c}{THEIA} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+vs.\ & $\Delta$ & $p$ & status & $\Delta$ & $p$ & status \\
+\midrule
+DER++   & $+0.132$ & $3.05{\times}10^{-5}$ & \textbf{Bonferroni} & $+0.017$ & $9.19{\times}10^{-3}$ & uncorr.\ only \\
+Naive   & $-0.013$ & $0.60$  & ns       & $+0.389$ & $3.05{\times}10^{-5}$ & \textbf{Bonferroni} \\
+EWC     & $+0.013$ & $0.71$  & ns       & $+0.375$ & $3.05{\times}10^{-5}$ & \textbf{Bonferroni} \\
+SI      & $-0.015$ & $0.67$  & ns       & $+0.355$ & $1.53{\times}10^{-4}$ & \textbf{Bonferroni} \\
+Replay  & $-0.020$ & $0.43$  & ns       & $+0.425$ & $3.05{\times}10^{-5}$ & \textbf{Bonferroni} \\
+DER++R  & $-0.016$ & $0.30$  & ns       & $+0.054$ & $6.29{\times}10^{-3}$ & uncorr.\ only \\
+DER++IG & $-0.064$ & $3.05{\times}10^{-5}$ & \textbf{Bonf.\ (loss)} & $+0.003$ & $0.18$ & ns \\
+A-GEM   & $-0.167$ & $3.05{\times}10^{-5}$ & \textbf{Bonf.\ (loss; frozen)} & $-0.037$ & $3.05{\times}10^{-5}$ & \textbf{Bonf.\ (loss; frozen)} \\
+MAS     & $-0.163$ & $3.05{\times}10^{-5}$ & \textbf{Bonf.\ (loss; frozen)} & $-0.034$ & $3.05{\times}10^{-5}$ & \textbf{Bonf.\ (loss; frozen)} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

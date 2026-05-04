@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+wheels/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.tox/
+.cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Experiment artifacts (data lives on HuggingFace; checkpoints on H100 scratch)
+checkpoints/
+runs/
+wandb/
+outputs/
+logs/
+*.ckpt
+*.pt
+*.pth
+
+# Large raw datasets — keep anchor JSONs (≤ 200 KB each) tracked.
+data/processed/
+data/raw/
+data/cicids2017/
+data/darpa-tc/
+
+# Local sha256 dumps
+*.sha256
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Tectonic cache (if cloned alongside the paper repo)
+*.log
+*.aux
+*.bbl
+*.blg

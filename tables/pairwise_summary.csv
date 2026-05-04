@@ -1,0 +1,11 @@
+,3cTRACE,3cTHEIA
+vs.\,,p,status,,p,status
+DER++,+0.132,3.0510^-5,Bonferroni,+0.017,9.1910^-3,uncorr.\ only
+Naive,-0.013,0.60,ns,+0.389,3.0510^-5,Bonferroni
+EWC,+0.013,0.71,ns,+0.375,3.0510^-5,Bonferroni
+SI,-0.015,0.67,ns,+0.355,1.5310^-4,Bonferroni
+Replay,-0.020,0.43,ns,+0.425,3.0510^-5,Bonferroni
+DER++R,-0.016,0.30,ns,+0.054,6.2910^-3,uncorr.\ only
+DER++IG,-0.064,3.0510^-5,Bonf.\ (loss),+0.003,0.18,ns
+A-GEM,-0.167,3.0510^-5,Bonf.\ (loss; frozen),-0.037,3.0510^-5,Bonf.\ (loss; frozen)
+MAS,-0.163,3.0510^-5,Bonf.\ (loss; frozen),-0.034,3.0510^-5,Bonf.\ (loss; frozen)

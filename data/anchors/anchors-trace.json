@@ -1,0 +1,2886 @@
+[
+  {
+    "edge_id": 9892716,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9891956,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892203,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698798,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9884927,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_ACCEPT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697828,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_WRITE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9891900,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_WRITE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697994,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9887309,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_MPROTECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892268,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697259,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9699541,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697082,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698936,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697630,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697829,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892260,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9891904,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_MPROTECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9887099,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_FORK",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697086,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698999,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697091,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9696517,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_WRITE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9696508,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_MPROTECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697832,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892590,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_WRITE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9884963,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_FORK",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698808,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892219,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9891907,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892249,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9699153,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698905,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892586,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9696489,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892176,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697943,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697935,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698945,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9703094,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697654,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892251,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9699535,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9884960,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXECUTE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892218,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697883,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9699532,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697615,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892269,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698937,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892059,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9696513,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_WRITE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698930,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9699543,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9696500,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_FORK",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697711,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9699147,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892258,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892192,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697915,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9696494,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892240,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697833,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_WRITE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892194,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9891955,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698944,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9696510,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9884928,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892058,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9696486,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_READ",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892160,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9891987,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698929,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697942,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9699544,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697827,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_MPROTECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697913,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892593,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697653,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_FORK",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697623,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892072,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9699385,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697912,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9884923,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_FORK",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892220,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892715,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892237,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697962,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892162,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698906,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698992,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697835,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9891973,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892073,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892191,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698921,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892729,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892528,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_WRITE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892594,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698605,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9696495,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892071,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892177,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892527,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697977,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697882,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9699388,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9699148,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697881,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_WRITE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697961,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9696501,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_ACCEPT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697936,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698978,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892175,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9891972,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9703096,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9699537,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892270,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892525,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9703088,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9696506,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9891988,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9696675,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698888,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892250,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9696493,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697090,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697889,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698983,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892259,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892236,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892526,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698922,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698797,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9891911,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_WRITE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697993,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892728,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698887,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697976,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9702841,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697613,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698809,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892595,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892201,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697888,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892589,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9696487,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_WRITE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698602,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892202,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9891903,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9887101,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXECUTE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892062,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9699547,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698994,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXECUTE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892161,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9892759,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697323,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9698979,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9891910,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9697080,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9884634,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_FORK",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9891902,
+    "window_idx": 4,
+    "label": 1,
+    "edge_type": "EVENT_FORK",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9840943,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9650735,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_READ",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9683051,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10028706,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9908544,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9654688,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9599540,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9660351,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9677296,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9734582,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9622123,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9930570,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9816498,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10065229,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9638366,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_ACCEPT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9720389,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9718653,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9728441,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9863855,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10004794,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9823170,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9818687,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9841970,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9656998,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9864942,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9973140,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9961546,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9890611,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9840259,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10082575,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_READ",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9766657,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9640538,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_FORK",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9621693,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9686386,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9788753,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9640196,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9732263,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9839252,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9650864,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9754416,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9618353,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9985877,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9810709,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9830062,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9833975,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9894276,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10037944,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10034679,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9846810,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9693540,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9767976,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9729925,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9924495,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9612322,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9904476,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9823854,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9924752,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9634546,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_READ",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10013605,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9923848,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10079931,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9853498,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9877425,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10037825,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9837311,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10079333,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9950290,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9896852,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9891724,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_WRITE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10035607,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9832438,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9976494,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10000573,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10095655,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9967589,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9699856,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9912069,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9794426,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10080474,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_WRITE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9948931,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9597824,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10083631,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9605434,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9970149,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9691556,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_ACCEPT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9760433,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9600916,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_ACCEPT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9660129,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10094332,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10096241,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9937510,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9749729,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9985906,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_FORK",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9775256,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9675981,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9647000,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9854692,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10054604,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9902414,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10069701,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10024787,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9838374,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10075776,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9709274,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9989359,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9939194,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9604524,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9915703,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9652724,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9787360,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9617355,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9602838,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_ACCEPT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9699866,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_ACCEPT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9706598,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10090663,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9902654,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9985163,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9988284,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9982394,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9797111,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_ACCEPT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9972005,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9810999,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9896888,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9616729,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9757636,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9654600,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10024406,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_READ",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9840284,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9706343,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10079049,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9897062,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9716482,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10040992,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9711786,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9916706,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9913231,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9602097,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9886385,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9642665,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9673217,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10009978,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9643472,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9932882,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9906880,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_FORK",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9758812,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10097083,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10094083,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9737566,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9656138,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10088391,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_ACCEPT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9866316,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9809504,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_ACCEPT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9973889,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9634632,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9719763,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10086301,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9751066,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9702683,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_EXECUTE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9992425,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9981850,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9928409,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10071314,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10095411,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9820744,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9815607,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9918802,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9828097,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9610474,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9913592,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9655281,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_EXECUTE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9630767,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10034491,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9738461,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_EXECUTE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10058332,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9846725,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9988162,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9846535,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9965374,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_ACCEPT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9755826,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_ACCEPT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10064385,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9949209,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_ACCEPT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9792187,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9920066,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10096753,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9657289,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9751472,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_FORK",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9660005,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9823275,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9840931,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9793563,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10077921,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_WRITE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9640662,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10027739,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9999757,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9707546,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9889456,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9811099,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9618725,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10020441,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9963734,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9786060,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9621171,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9809262,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9904541,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9708006,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9666873,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9763574,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9773165,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9636016,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_EXECUTE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9703994,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9934461,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9661479,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9750769,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_ACCEPT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9897806,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9739220,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9924043,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9632600,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9818022,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9824196,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9824264,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9997979,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9691146,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9753627,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10101162,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9865869,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9784017,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_OTHER",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10009087,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9707191,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10099870,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9684056,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9807298,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9991059,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_ACCEPT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9693716,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9801674,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10071364,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9612287,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9931588,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 10074552,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_READ",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9973474,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_FORK",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9799807,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9919415,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_ACCEPT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9610856,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9758102,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9623244,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9958243,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9925710,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_EXIT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9717355,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CLONE",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9825761,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9920105,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  },
+  {
+    "edge_id": 9967260,
+    "window_idx": 4,
+    "label": 0,
+    "edge_type": "EVENT_CONNECT",
+    "dataset": "trace"
+  }
+]
